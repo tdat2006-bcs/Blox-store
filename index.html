@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blox Store - Marketplace mua bán tài khoản Blox Fruits">
+    <title>BLOX STORE | Premium Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<header class="header" id="header">
+    <a href="#" class="logo">
+        <span class="logo-icon">⚔</span>
+        BLOX<span>STORE</span>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="#home" class="active">Trang chủ</a>
+        <a href="#accounts">Danh sách ACC</a>
+        <a href="#features">Dịch vụ</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="cart-btn" id="cartBtn">
+            🛒 <span id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content reveal">
+        <div class="status">
+            <span class="pulse"></span>
+            MARKETPLACE BLOX FRUITS
+        </div>
+
+        <h1>
+            YOUR NEXT<br>
+            <span>LEGENDARY</span><br>
+            ACCOUNT.
+        </h1>
+
+        <p>
+            Khám phá những tài khoản Blox Fruits chất lượng.
+            Sở hữu sức mạnh của riêng bạn và bắt đầu hành trình mới.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#accounts" class="primary-btn">KHÁM PHÁ ACC ↗</a>
+            <a href="#features" class="secondary-btn">Tìm hiểu thêm</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><strong>100+</strong><small>Tài khoản</small></div>
+            <div><strong>24/7</strong><small>Hỗ trợ</small></div>
+            <div><strong>100%</strong><small>Minh bạch</small></div>
+        </div>
+    </div>
+
+    <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-circle">
+            <div class="hero-symbol">⚡</div>
+        </div>
+        <div class="floating-card card-top">
+            <span>🔥</span>
+            <div><strong>MYTHICAL</strong><small>Premium Collection</small></div>
+        </div>
+        <div class="floating-card card-bottom">
+            <span>💎</span>
+            <div><strong>LEVEL MAX</strong><small>Legendary Power</small></div>
+        </div>
+    </div>
+</section>
+
+<section class="features reveal" id="features">
+    <div class="feature">
+        <span>🛡️</span>
+        <div><h3>Minh bạch</h3><p>Thông tin ACC rõ ràng</p></div>
+    </div>
+    <div class="feature">
+        <span>⚡</span>
+        <div><h3>Nhanh chóng</h3><p>Hỗ trợ đặt hàng</p></div>
+    </div>
+    <div class="feature">
+        <span>💎</span>
+        <div><h3>Đa dạng</h3><p>Nhiều mức giá lựa chọn</p></div>
+    </div>
+</section>
+
+<section class="accounts section" id="accounts">
+    <div class="section-heading reveal">
+        <div>
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2>ACC <span>FEATURED</span></h2>
+            <p>Khám phá bộ sưu tập tài khoản nổi bật.</p>
+        </div>
+        <div class="live-status"><span class="pulse"></span> MARKET ONLINE</div>
+    </div>
+
+    <div class="filter-bar reveal">
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" id="searchInput" placeholder="Tìm ACC, trái ác quỷ...">
+        </div>
+
+        <select id="priceFilter">
+            <option value="all">Tất cả mức giá</option>
+            <option value="low">Dưới 100K</option>
+            <option value="mid">100K - 300K</option>
+            <option value="high">Trên 300K</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <article class="product-card reveal" data-id="1" data-price="79000" data-name="acc starter">
+            <div class="product-image image-one">
+                <span class="product-tag">HOT</span>
+                <span class="game-icon">🍎</span>
+                <span class="image-level">LEVEL 700+</span>
+            </div>
+            <div class="product-info">
+                <div class="product-category">STARTER ACCOUNT</div>
+                <h3>ACC Tân Thủ</h3>
+                <div class="product-details">
+                    <span>⚔ Level: 700+</span>
+                    <span>🍏 Trái: Random</span>
+                </div>
+                <div class="product-bottom">
+                    <div class="price">79.000đ</div>
+                    <button class="buy-btn" data-id="1">Mua ngay ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card reveal" data-id="2" data-price="159000" data-name="acc leopard">
+            <div class="product-image image-two">
+                <span class="product-tag purple">POPULAR</span>
+                <span class="game-icon">🐆</span>
+                <span class="image-level">LEVEL 1500+</span>
+            </div>
+            <div class="product-info">
+                <div class="product-category">RARE ACCOUNT</div>
+                <h3>ACC Leopard</h3>
+                <div class="product-details">
+                    <span>⚔ Level: 1500+</span>
+                    <span>🍏 Trái: Leopard</span>
+                </div>
+                <div class="product-bottom">
+                    <div class="price">159.000đ</div>
+                    <button class="buy-btn" data-id="2">Mua ngay ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card reveal" data-id="3" data-price="259000" data-name="acc dragon">
+            <div class="product-image image-three">
+                <span class="product-tag gold">PREMIUM</span>
+                <span class="game-icon">🐉</span>
+                <span class="image-level">LEVEL 2000+</span>
+            </div>
+            <div class="product-info">
+                <div class="product-category">MYTHICAL ACCOUNT</div>
+                <h3>ACC Dragon</h3>
+                <div class="product-details">
+                    <span>⚔ Level: 2000+</span>
+                    <span>🍏 Trái: Dragon</span>
+                </div>
+                <div class="product-bottom">
+                    <div class="price">259.000đ</div>
+                    <button class="buy-btn" data-id="3">Mua ngay ↗</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card reveal" data-id="4" data-price="399000" data-name="acc max kitsune">
+            <div class="product-image image-four">
+                <span class="product-tag gold">BEST SELLER</span>
+                <span class="game-icon">🦊</span>
+                <span class="image-level">LEVEL MAX</span>
+            </div>
+            <div class="product-info">
+                <div class="product-category">LEGENDARY ACCOUNT</div>
+                <h3>ACC Max Kitsune</h3>
+                <div class="product-details">
+                    <span>⚔ Level: MAX</span>
+                    <span>🍏 Trái: Kitsune</span>
+                </div>
+                <div class="product-bottom">
+                    <div class="price">399.000đ</div>
+                    <button class="buy-btn" data-id="4">Mua ngay ↗</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+    <p class="empty-message" id="emptyMessage">Không tìm thấy tài khoản phù hợp.</p>
+</section>
+
+<section class="cta reveal">
+    <div>
+        <span class="eyebrow">JOIN THE ADVENTURE</span>
+        <h2>SẴN SÀNG CHO<br><span>HÀNH TRÌNH MỚI?</span></h2>
+        <p>Lựa chọn tài khoản phù hợp và bắt đầu ngay hôm nay.</p>
+    </div>
+    <a href="#accounts" class="primary-btn">CHỌN TÀI KHOẢN ↗</a>
+</section>
+
+</main>
+
+<footer id="contact">
+    <a href="#" class="logo">⚔ BLOX<span>STORE</span></a>
+    <p>Marketplace giao dịch tài khoản Blox Fruits.</p>
+    <div class="footer-links">
+        <a href="#home">Trang chủ</a>
+        <a href="#accounts">Tài khoản</a>
+        <a href="#features">Dịch vụ</a>
+    </div>
+    <small>© 2026 BLOX STORE. Fan-made marketplace, không liên kết chính thức với Roblox.</small>
+</footer>
+
+<!-- CART MODAL -->
+<div class="modal-overlay" id="cartModal">
+    <div class="modal">
+        <button class="close-btn" id="closeCart">×</button>
+        <span class="eyebrow">YOUR COLLECTION</span>
+        <h2>GIỎ HÀNG</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+            <span>Tổng cộng</span>
+            <strong id="cartTotal">0đ</strong>
+        </div>
+        <button class="primary-btn checkout-btn" id="checkoutBtn">TIẾN HÀNH ĐẶT HÀNG ↗</button>
+    </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay" id="orderModal">
+    <div class="modal">
+        <button class="close-btn" id="closeOrder">×</button>
+        <span class="eyebrow">ORDER INFORMATION</span>
+        <h2>ĐẶT HÀNG</h2>
+        <p class="modal-desc">Điền thông tin để tạo yêu cầu mua ACC.</p>
+        <form id="orderForm">
+            <input type="text" id="customerName" placeholder="Tên của bạn" required>
+            <input type="tel" id="customerPhone" placeholder="Số điện thoại / Zalo" required>
+            <textarea id="customerNote" placeholder="Ghi chú thêm (nếu có)"></textarea>
+            <button class="primary-btn checkout-btn" type="submit">XÁC NHẬN ĐẶT HÀNG</button>
+        </form>
+        <p class="demo-note">Đây là giao diện demo. Chưa tích hợp thanh toán hoặc gửi đơn hàng lên máy chủ.</p>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
